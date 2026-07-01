@@ -49,9 +49,8 @@ The primary application bar (`noctalia-shell`) is based on the exceptional work 
 
 > [**noctalia-dev/noctalia-shell**](https://github.com/noctalia-dev/noctalia-shell)
 
-### Community
-
-Join the Discord server: [HERE](https://discord.gg/rQTabZmYHh)
+### credit
+[Echilonvibin/minimaLinux](https://github.com/Echilonvibin/minimaLinux)
 
 
 ## 📦 What's Included?
